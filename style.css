@@ -87,13 +87,10 @@ a:focus-visible { outline: 2px solid var(--menthe); outline-offset: 3px; border-
 }
 .logo:hover { color: var(--texte); }
 .logo-marque {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+  display: block;
   width: 40px;
   height: 40px;
-  border-radius: 12px;
-  background: var(--accent);
+  border-radius: 22.5%;
   flex-shrink: 0;
 }
 .nav-liens { display: flex; align-items: center; flex-wrap: wrap; gap: 0.5rem 1.6rem; font-size: 0.95rem; font-weight: 500; }
