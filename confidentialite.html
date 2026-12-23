@@ -42,7 +42,7 @@
 
   <section class="contenu">
     <div class="enveloppe">
-      <p class="date-maj">Dernière mise à jour&nbsp;: 12 décembre 2026</p>
+      <p class="date-maj">Dernière mise à jour&nbsp;: 23 décembre 2026</p>
 
       <h2>Qui nous sommes</h2>
       <p>Economia est une application mobile de finances personnelles destinée au public québécois, exploitée depuis le Québec, Canada.</p>
@@ -54,24 +54,34 @@
       <p>Lorsque vous créez un compte, nous recueillons votre adresse courriel. Si vous vous inscrivez avec Google ou avec Apple, nous recevons de ce fournisseur votre adresse courriel et un identifiant de compte. Si vous utilisez la fonction «&nbsp;Masquer mon adresse courriel&nbsp;» d'Apple, nous ne recevons que l'adresse relais fournie par Apple. Pendant l'accueil, vous pouvez aussi indiquer votre prénom (facultatif)&nbsp;; il sert seulement à personnaliser l'application.</p>
 
       <h3>Données financières que vous saisissez</h3>
-      <p>Les transactions que vous ajoutez&nbsp;: marchand, montant, catégorie, date, nom du produit, ainsi que les objectifs d'épargne et les paramètres de budget que vous configurez. Lorsque vous scannez un reçu, nous gardons aussi la liste de ses articles (nom lu sur le reçu, nom lisible et prix de chaque ligne), que vous pouvez corriger. Ces renseignements viennent de vous, par scan ou par saisie manuelle.</p>
+      <p>Les transactions que vous ajoutez&nbsp;: marchand, montant, catégorie, date, nom du produit, ainsi que votre revenu, vos factures, l'argent reçu, vos dettes, vos objectifs d'épargne et les paramètres de budget que vous configurez. Lorsque vous scannez un reçu, nous gardons aussi la liste de ses articles (nom lu sur le reçu, nom lisible et prix de chaque ligne), que vous pouvez corriger. Ces renseignements viennent de vous, par scan ou par saisie manuelle.</p>
+      <p><strong>Estimation du début de mois.</strong> Si vous vous inscrivez en cours de mois, nous pouvons vous demander combien vous pensez avoir déjà dépensé. Nous gardons ce montant et la date de votre réponse, pour calculer votre budget du premier mois. Si vous touchez «&nbsp;Je ne sais pas&nbsp;», l'application met une estimation à votre place. Vous pouvez corriger ce montant pendant ce premier mois, dans Profil&nbsp;&gt; «&nbsp;Mon début de mois&nbsp;».</p>
+      <p><strong>Jours sans dépense.</strong> Quand vous touchez «&nbsp;Rien dépensé&nbsp;», nous gardons la date de ce jour et le moment où vous l'avez confirmé. Cela sert seulement à votre semaine et à votre série.</p>
 
       <h3>Photos de reçus</h3>
-      <p>Lorsque vous scannez un reçu ou que vous en joignez un à une dépense, Economia peut en garder une photo pour que vous la retrouviez plus tard.</p>
+      <p>Lorsque vous enregistrez une dépense à partir d'un reçu scanné, ou que vous joignez un reçu à une dépense, Economia en garde une photo pour que vous la retrouviez plus tard. Si vous scannez un reçu sans enregistrer la dépense, la photo n'est pas gardée.</p>
       <ul>
         <li><strong>Où elles sont gardées.</strong> Les photos sont stockées chez Supabase, notre hébergeur, au Canada (région de Montréal), dans un espace privé. Elles ne sont ni publiques ni visibles par les autres utilisateurs.</li>
+        <li><strong>Combien de temps.</strong> Nous gardons ces photos tant que votre compte est actif, ou jusqu'à ce que vous les supprimiez. Elles ne s'effacent pas toutes seules.</li>
         <li><strong>Une copie allégée.</strong> Nous gardons une version réduite de la photo (environ 150&nbsp;Ko), assez nette pour lire le reçu, et non l'image d'origine.</li>
         <li><strong>Analyse par l'IA.</strong> Lorsque vous <em>scannez</em> un reçu, la photo est envoyée à Anthropic, qui la traite aux États-Unis pour lire le magasin, les articles et les montants (voir «&nbsp;Anthropic — fonctions d'intelligence artificielle&nbsp;» plus bas, notamment pour le consentement). Lorsque vous <em>joignez</em> simplement une photo à une dépense, elle n'est pas envoyée à l'IA.</li>
         <li><strong>Ce que vous voyez selon votre forfait.</strong> Avec le forfait Gratuit, vous voyez les photos gardées dans les 30&nbsp;derniers jours. Les plus anciennes ne sont pas effacées&nbsp;: elles sont seulement masquées et redeviennent visibles avec Premium. Vous pouvez demander leur effacement en nous écrivant, ou les effacer toutes en supprimant votre compte. Avec Premium, vous voyez toutes vos photos.</li>
-        <li><strong>Vous pouvez les supprimer.</strong> Vous pouvez supprimer à tout moment une photo que vous voyez, depuis le détail de la dépense. La dépense reste, seule la photo est effacée. Si vous supprimez une dépense, sa photo est effacée aussi.</li>
+        <li><strong>Vous pouvez les supprimer.</strong> Vous pouvez supprimer à tout moment une photo que vous voyez, depuis le détail de la dépense. La dépense reste, seule la photo est effacée. Si vous supprimez une dépense, sa photo est effacée aussi, même si elle est masquée. Si un reçu a été réparti en plusieurs dépenses, la photo est effacée avec la dernière.</li>
         <li><strong>À la suppression de votre compte</strong>, toutes vos photos de reçus sont effacées, en même temps que vos autres données.</li>
+      </ul>
+
+      <h3>Conversations avec le Coach</h3>
+      <p>Nous gardons le texte de vos questions et des réponses du Coach, pour que vous retrouviez votre conversation. Il est stocké chez Supabase, au Canada (région de Montréal), tant que votre compte est actif.</p>
+      <ul>
+        <li><strong>Les images que vous joignez.</strong> Une image jointe à une question est envoyée à Anthropic, aux États-Unis, avec cette question seulement, pour que le Coach puisse y répondre. Economia ne la garde pas&nbsp;: seul le texte de l'échange est conservé. Évitez d'y laisser des renseignements dont le Coach n'a pas besoin, comme un numéro de compte.</li>
+        <li><strong>Vous pouvez tout effacer</strong> à tout moment&nbsp;: Coach IA&nbsp;&gt; Paramètres&nbsp;&gt; «&nbsp;Effacer la conversation&nbsp;». Elle est aussi effacée avec votre compte.</li>
       </ul>
 
       <h3>Étiquette «&nbsp;Pour mes impôts&nbsp;»</h3>
       <p>Vous pouvez marquer une dépense «&nbsp;Pour mes impôts&nbsp;» (frais médicaux, dons, dépenses d'entreprise) et exporter ces reçus en PDF ou en CSV. C'est une aide pour retrouver vos reçus, et non un conseil fiscal&nbsp;: Economia ne vous dit pas ce que vous pouvez déclarer. Vérifiez-le auprès de l'Agence du revenu du Canada ou de Revenu Québec.</p>
 
       <h3>Région pour les circulaires (Premium)</h3>
-      <p>Si vous l'indiquez dans les paramètres du Coach, nous gardons les 3&nbsp;premiers caractères de votre code postal (par exemple H7H), jamais le code complet. Ils servent seulement à choisir les circulaires de votre région. Vous pouvez les retirer au même endroit («&nbsp;Retirer ma région&nbsp;»).</p>
+      <p>Dans les versions de l'application avant la 1.7.0&nbsp;: si vous l'indiquez dans les paramètres du Coach, nous gardons les 3&nbsp;premiers caractères de votre code postal (par exemple H7H), jamais le code complet. Ils servent seulement à choisir les circulaires de votre région. Vous pouvez les retirer au même endroit («&nbsp;Retirer ma région&nbsp;»). À partir de la version 1.7.0, l'application n'utilise plus votre région&nbsp;; si vous en aviez indiqué une, écrivez-nous à <a href="mailto:confidentialite@economia.ca">confidentialite@economia.ca</a> pour la faire effacer.</p>
 
       <h3>Offres de circulaires vues (Premium)</h3>
       <p>Lorsque l'application vous montre des spéciaux dans «&nbsp;Tes produits&nbsp;», elle note lesquels&nbsp;: magasin, produit, prix, prix régulier, dates de validité et zone. Elle s'en sert pour calculer ce que vous avez économisé, seulement quand un reçu scanné prouve que vous avez payé le prix du spécial. Ces renseignements sont effacés après 120&nbsp;jours.</p>
@@ -102,7 +112,7 @@
       <h3>Statistiques d'utilisation</h3>
       <p>Depuis la version 1.6.1, Economia peut envoyer des statistiques d'utilisation à PostHog pour nous aider à améliorer l'application. Cette fonction est désactivée par défaut.</p>
       <ul>
-        <li><strong>Votre consentement.</strong> Si vous créez votre compte à partir de la version 1.6.1, nous vous le demandons une seule fois, à la fin de l'inscription. Sinon, la fonction reste désactivée tant que vous ne l'activez pas dans Profil&nbsp;&gt; «&nbsp;Aider à améliorer Economia&nbsp;». Vous pouvez aussi la retirer à tout moment au même endroit. Tant que vous n'avez pas répondu «&nbsp;Oui&nbsp;», rien n'est envoyé.</li>
+        <li><strong>Votre consentement.</strong> Si vous créez votre compte à partir de la version 1.6.1, nous vous le demandons une seule fois, à la fin de l'inscription. Sinon, la fonction reste désactivée tant que vous ne l'activez pas dans Profil&nbsp;&gt; «&nbsp;Confidentialité et compte&nbsp;»&nbsp;&gt; «&nbsp;Aider à améliorer Economia&nbsp;» (directement dans le Profil avant la version 1.7.0). Vous pouvez aussi la retirer à tout moment au même endroit. Tant que vous n'avez pas répondu «&nbsp;Oui&nbsp;», rien n'est envoyé.</li>
         <li><strong>Ce qui est envoyé.</strong> Des événements d'utilisation&nbsp;: ouverture de l'application (une fois par jour au plus), inscription terminée et sa méthode (courriel, Google ou Apple), accueil terminé, dépense ajoutée et sa source (saisie manuelle ou scan), scan terminé (reçu ou produit, réussi ou non), question posée au Coach et sa source, limite mensuelle atteinte, écran Premium affiché et d'où il vient, essai commencé, achat annulé, export pour les impôts (PDF ou CSV), notification ouverte et son type. S'y ajoutent votre forfait (Gratuit ou Premium), la version de l'application, le fabricant, le modèle et le système de votre appareil, la taille de l'écran, la langue et le fuseau horaire. Ces données sont associées à un identifiant de compte aléatoire.</li>
         <li><strong>Ce qui n'est jamais envoyé.</strong> Aucun montant, aucun nom de magasin, aucun contenu de reçu, aucun texte que vous écrivez, ni votre adresse courriel, ni votre nom. La localisation à partir de l'adresse IP est désactivée, et il n'y a ni enregistrement d'écran ni capture automatique. Ces statistiques ne servent pas à la publicité et ne sont pas revendues.</li>
         <li><strong>Où elles sont traitées.</strong> PostHog héberge ces données sur ses serveurs situés dans l'Union européenne. Elles sont donc traitées à l'extérieur du Québec.</li>
@@ -123,16 +133,16 @@
       <p>Economia s'appuie sur les services suivants pour fonctionner. Chacun est lié par ses propres engagements de confidentialité.</p>
 
       <h3>Supabase — hébergement et base de données</h3>
-      <p>Votre compte et tout ce que vous saisissez dans l'application, les photos de reçus et leurs articles, votre région (3&nbsp;caractères), les offres de circulaires vues, vos recherches et suivis de prix, votre jeton de notifications, vos avis sur l'application et vos choix de consentement sont stockés chez Supabase, au Canada (région de Montréal). L'accès est protégé par des règles de sécurité au niveau des lignes&nbsp;: un compte ne peut lire que ses propres données. Supabase agit à titre de sous-traitant pour l'hébergement. Ces données sont gardées tant que votre compte est actif, sauf les durées plus courtes indiquées dans «&nbsp;Conservation&nbsp;».</p>
+      <p>Votre compte et tout ce que vous saisissez dans l'application, vos conversations avec le Coach, les photos de reçus et leurs articles, votre région (3&nbsp;caractères), les offres de circulaires vues, vos recherches et suivis de prix, votre jeton de notifications, vos avis sur l'application et vos choix de consentement sont stockés chez Supabase, au Canada (région de Montréal). L'accès est protégé par des règles de sécurité au niveau des lignes&nbsp;: un compte ne peut lire que ses propres données. Supabase agit à titre de sous-traitant pour l'hébergement. Ces données sont gardées tant que votre compte est actif, sauf les durées plus courtes indiquées dans «&nbsp;Conservation&nbsp;».</p>
 
       <h3>Anthropic — fonctions d'intelligence artificielle</h3>
       <p>Seulement après votre consentement explicite, les renseignements suivants sont envoyés à l'API d'Anthropic (modèle Claude), aux États-Unis, pour produire le résultat que vous demandez&nbsp;:</p>
       <ul>
         <li>les photos de reçus que vous scannez&nbsp;;</li>
-        <li>en mode Produit du scanner, le nom du produit et le nom du magasin, en texte seulement (aucune photo, et pas le prix payé)&nbsp;;</li>
-        <li>vos questions au Coach, l'historique de vos échanges et les images que vous y joignez&nbsp;;</li>
-        <li>vos données de budget (revenu, objectif d'épargne, transactions récentes, dépenses fixes, projets d'épargne, entrées d'argent), pour le Coach et les conseils&nbsp;;</li>
-        <li>si vous êtes Premium et avez indiqué votre région&nbsp;: les 3&nbsp;caractères de la région et les offres publiques des circulaires de votre zone.</li>
+        <li>en mode Produit du scanner (versions de l'application avant la 1.7.0), le nom du produit et le nom du magasin, en texte seulement&nbsp;: aucune photo du produit, et pas le prix payé&nbsp;;</li>
+        <li>vos questions au Coach, vos derniers échanges avec lui, les images que vous y joignez et vos réglages du Coach (ton, longueur des réponses, sujets choisis)&nbsp;;</li>
+        <li>vos données de budget, pour le Coach et les conseils&nbsp;: revenu, objectif d'épargne, transactions du mois et transactions récentes, dépenses fixes, projets d'épargne, budgets par catégorie, argent reçu (avec votre note et le nom de l'objectif ou de la dette où vous l'avez mis), estimation du début de mois et sa date, et titres de vos derniers conseils&nbsp;;</li>
+        <li>versions de l'application avant la 1.7.0 seulement&nbsp;: si vous êtes Premium et avez indiqué votre région, les 3&nbsp;caractères de la région et les offres publiques des circulaires de votre zone.</li>
       </ul>
       <p>Vous pouvez retirer votre consentement à tout moment depuis votre profil&nbsp;: plus rien n'est alors envoyé à Anthropic. Anthropic indique ne pas utiliser les données envoyées par son API pour entraîner ses modèles. La durée de conservation chez Anthropic suit sa <a href="https://www.anthropic.com/legal/privacy">politique de confidentialité</a>.</p>
 
@@ -171,6 +181,7 @@
       <h2>Pourquoi nous utilisons ces renseignements</h2>
       <ul>
         <li>Créer et sécuriser votre compte.</li>
+        <li>Calculer votre budget, votre montant du jour et votre série.</li>
         <li>Analyser les reçus et les produits que vous soumettez.</li>
         <li>Afficher votre historique, vos objectifs et les conseils du coach.</li>
         <li>Compter votre utilisation mensuelle par rapport au quota d'analyses.</li>
@@ -194,7 +205,7 @@
         <li><strong>Statistiques d'utilisation (PostHog)</strong>&nbsp;: plus rien n'est envoyé si vous retirez votre consentement.</li>
         <li><strong>Avis sur l'application</strong>&nbsp;: tant que votre compte est actif.</li>
       </ul>
-      <p>Lorsque vous demandez la suppression de votre compte, le compte, les transactions, les photos de reçus, vos avis sur l'application, la région, les suivis de prix, les offres vues et le jeton de notifications sont effacés définitivement. Les statistiques d'utilisation associées à votre compte chez PostHog sont aussi supprimées (l'effacement complet peut prendre quelques jours chez PostHog). Les recherches de prix des 3&nbsp;derniers mois ne sont alors plus rattachées à vous, et sont effacées à leur terme.</p>
+      <p>Lorsque vous demandez la suppression de votre compte, le compte, les transactions et les autres renseignements de budget (dont l'estimation du début de mois et les jours sans dépense), les conversations avec le Coach, les photos de reçus, vos avis sur l'application, la région, les suivis de prix, les offres vues et le jeton de notifications sont effacés définitivement. Les statistiques d'utilisation associées à votre compte chez PostHog sont aussi supprimées (l'effacement complet peut prendre quelques jours chez PostHog). Les recherches de prix des 3&nbsp;derniers mois ne sont alors plus rattachées à vous, et sont effacées à leur terme.</p>
 
       <h2>Vos droits</h2>
       <p>Conformément à la <em>Loi sur la protection des renseignements personnels dans le secteur privé</em> du Québec (loi&nbsp;25) et aux lois applicables, vous pouvez&nbsp;:</p>
@@ -204,7 +215,7 @@
         <li>demander la suppression de votre compte et de vos données&nbsp;;</li>
         <li>retirer votre consentement en cessant d'utiliser l'application et en demandant la suppression de votre compte.</li>
       </ul>
-      <p>Vous pouvez aussi, à tout moment et sans cesser d'utiliser l'application&nbsp;: retirer votre consentement aux statistiques d'utilisation (Profil&nbsp;&gt; «&nbsp;Aider à améliorer Economia&nbsp;») et aux fonctions d'intelligence artificielle, depuis votre profil&nbsp;; retirer votre région dans les paramètres du Coach&nbsp;; arrêter le suivi d'un prix&nbsp;; couper les notifications dans les réglages de votre iPhone.</p>
+      <p>Vous pouvez aussi, à tout moment et sans cesser d'utiliser l'application&nbsp;: retirer votre consentement aux statistiques d'utilisation (Profil&nbsp;&gt; «&nbsp;Confidentialité et compte&nbsp;»&nbsp;&gt; «&nbsp;Aider à améliorer Economia&nbsp;», ou directement dans le Profil avant la version 1.7.0) et aux fonctions d'intelligence artificielle, depuis votre profil&nbsp;; retirer votre région dans les paramètres du Coach (versions avant la 1.7.0) ou en nous écrivant&nbsp;; arrêter le suivi d'un prix&nbsp;; couper les notifications dans les réglages de votre iPhone.</p>
       <p>Pour exercer l'un de ces droits ou pour porter plainte, écrivez à <a href="mailto:confidentialite@economia.ca">confidentialite@economia.ca</a> à partir de l'adresse associée à votre compte.</p>
 
       <h2>Enfants</h2>
