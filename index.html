@@ -47,7 +47,21 @@ html{scroll-behavior:smooth}
 .carte-objectif-ligne{font-size:13.5px;line-height:1.4;color:#B8BCD6}
 @keyframes avancer{from{width:0}}
 @media (prefers-reduced-motion: reduce){.carte-objectif-barre span{animation:none}}
+/* Le montant du jour hors de l'app : grande carte et petit widget */
+.dehors{max-width:1200px;margin:0 auto;padding:0 24px 120px;display:flex;flex-wrap:wrap;align-items:center;gap:64px}
+.dehors-texte{flex:1 1 460px;min-width:0;display:flex;flex-direction:column;gap:24px}
+.dehors-etiquette{align-self:flex-start;font-size:13px;font-weight:700;color:#0C0D1D;background:#4F8CFF;padding:7px 14px;border-radius:999px}
+.dehors h2{margin:0;font-family:'Bricolage Grotesque','Inter',sans-serif;font-size:clamp(38px,4.8vw,68px);line-height:1;font-weight:800;letter-spacing:-.035em;text-wrap:balance}
+.dehors h2 span{color:#4F8CFF}
+.dehors p{margin:0;font-size:18px;line-height:1.65;color:#B8BCD6;max-width:540px;text-wrap:pretty}
+.dehors p.dehors-note{font-size:15px;line-height:1.6;color:#8A8FB0}
+.dehors-image{flex:1 1 400px;min-width:0;position:relative;display:flex;justify-content:center}
+.dehors-lueur{position:absolute;inset:0;border-radius:50%;background:radial-gradient(closest-side,#7C3AED,transparent 72%);opacity:.3;filter:blur(50px);pointer-events:none}
+.dehors-telephone{position:relative;width:300px;max-width:86%;box-sizing:border-box;padding:10px;border-radius:44px;background:#1C1F40;border:1px solid #2B2F58;box-shadow:0 40px 80px rgba(0,0,0,.55)}
+.dehors-telephone img{display:block;width:100%;height:auto;border-radius:34px}
+.dehors-widget{position:absolute;left:0;top:31%;width:158px;height:auto;border-radius:24px;box-shadow:0 24px 50px rgba(0,0,0,.55);transform:rotate(-5deg)}
 @media (max-width:720px){
+  .dehors-widget{width:140px;border-radius:21px}
   nav a[href="#comment"],nav a[href="#prix"],nav a[href="#faq"]{display:none}
 }
 </style>
@@ -143,6 +157,21 @@ html{scroll-behavior:smooth}
 <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-top: 4px"><span style="font-size: 17px; font-weight: 600">Par jour</span><span style="font-family: 'Bricolage Grotesque', 'Inter', sans-serif; font-size: 44px; font-weight: 800; letter-spacing: -0.03em; line-height: 1; color: #FFB85C; font-variant-numeric: tabular-nums">28,33 $</span></div>
 <span style="font-size: 14px; line-height: 1.5; color: #8A8FB0">L’app refait ce calcul chaque matin, avec ce que tu as vraiment dépensé la veille.</span>
 </div>
+</div>
+</section>
+
+<!-- 2 bis. SANS OUVRIR L'APP (depuis la version 1.7.2) -->
+<section aria-labelledby="dehors-titre" class="dehors">
+<div class="dehors-texte">
+<span class="dehors-etiquette">Nouveau</span>
+<h2 id="dehors-titre">Ton montant du jour, <span>sans ouvrir l’app.</span></h2>
+<p>Mets le widget sur ton écran d’accueil, ou la grande carte sur ton écran verrouillé. Tu vois ce qu’il te reste d’un coup d’œil, et le bouton «&nbsp;+&nbsp;» t’amène droit à l’ajout d’une dépense.</p>
+<p class="dehors-note">Aucun montant ne paraît sur ton écran verrouillé sans ton accord. La grande carte reste jusqu’à 8&nbsp;heures, et repart quand tu ouvres l’app.</p>
+</div>
+<div class="dehors-image">
+<div aria-hidden="true" class="dehors-lueur"></div>
+<div class="dehors-telephone"><img src="captures/site-carte.webp" width="680" height="1478" loading="lazy" decoding="async" alt="Grande carte d’Economia sur l’écran verrouillé d’un iPhone : il te reste 44 $ aujourd’hui, 15 $ dépensés sur 59 $"></div>
+<img class="dehors-widget" src="captures/site-widget.webp" width="474" height="474" loading="lazy" decoding="async" alt="Petit widget d’Economia : il te reste 44 $ sur 59 $ aujourd’hui">
 </div>
 </section>
 
