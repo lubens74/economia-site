@@ -42,7 +42,7 @@
 
   <section class="contenu">
     <div class="enveloppe">
-      <p class="date-maj">Dernière mise à jour&nbsp;: 27 décembre 2026</p>
+      <p class="date-maj">Dernière mise à jour&nbsp;: 29 décembre 2026</p>
 
       <h2>Qui nous sommes</h2>
       <p>Economia est une application mobile de finances personnelles destinée au public québécois, exploitée depuis le Québec, Canada.</p>
@@ -59,7 +59,7 @@
       <p>Les transactions que vous ajoutez&nbsp;: marchand, montant, catégorie, date, nom du produit, ainsi que votre revenu, vos factures, l'argent reçu, vos dettes, vos objectifs d'épargne et les paramètres de budget que vous configurez. Lorsque vous scannez un reçu, nous gardons aussi la liste de ses articles (nom lu sur le reçu, nom lisible et prix de chaque ligne), que vous pouvez corriger. Ces renseignements viennent de vous, par scan ou par saisie manuelle.</p>
       <p><strong>Estimation du début de mois.</strong> Si vous vous inscrivez en cours de mois, nous pouvons vous demander combien vous pensez avoir déjà dépensé. Nous gardons ce montant et la date de votre réponse, pour calculer votre budget du premier mois. Si vous touchez «&nbsp;Je ne sais pas&nbsp;», l'application met une estimation à votre place. Vous pouvez corriger ce montant pendant ce premier mois, dans Profil&nbsp;&gt; «&nbsp;Mon début de mois&nbsp;».</p>
       <p><strong>Votre épargne.</strong> À partir de la version 1.7.1, si vous le voulez, vous pouvez écrire le solde de votre compte épargne. Nous le gardons avec ce que vous mettez de côté, vos répartitions de fin de mois et les objectifs que vous avez achetés, pour calculer votre épargne libre et les montants que l'application vous propose, et pour vous montrer les objectifs achetés. C'est vous qui l'écrivez&nbsp;; l'application l'ajuste ensuite quand vous notez un versement, un achat, une répartition ou de l'argent reçu. Elle ne se connecte pas à votre banque pour l'obtenir.</p>
-      <p><strong>Votre épargne et l'IA.</strong> Si vous avez accepté les fonctions d'IA, le Coach et les conseils reçoivent l'épargne prévue pour le mois&nbsp;: la part pour vos objectifs et la part d'épargne libre que vous visez. Le Coach reçoit aussi vos objectifs en cours (nom, montant déjà mis de côté, montant visé et date) et l'argent reçu ce mois-ci que vous avez mis de côté. Ni le Coach ni les conseils ne reçoivent le solde de votre compte épargne, l'épargne libre calculée avec ce solde, vos répartitions de fin de mois ou la liste de vos objectifs achetés, sauf si vous en parlez vous-même dans une question ou une note.</p>
+      <p><strong>Votre épargne et l'IA.</strong> Si vous avez accepté les fonctions d'IA, le Coach et les conseils reçoivent l'épargne prévue pour le mois&nbsp;: la part pour vos objectifs et la part d'épargne libre que vous visez. Le Coach reçoit aussi vos objectifs en cours (nom, montant déjà mis de côté, montant visé et date) et l'argent reçu ce mois-ci que vous avez mis de côté. Ni le Coach ni les conseils ne reçoivent le solde de votre compte épargne, l'épargne libre calculée avec ce solde, vos répartitions de fin de mois ou la liste de vos objectifs achetés, sauf si vous en parlez vous-même dans une question ou une note. À partir de la version 1.7.3, le Coach et les conseils reçoivent aussi le total de l'argent que vous avez mis de côté ce mois-ci avec votre paie.</p>
       <p>Tous ces renseignements sur votre épargne sont effacés avec votre compte. Comme pour vos autres données, ils peuvent rester un certain temps dans nos sauvegardes (voir «&nbsp;Conservation&nbsp;»).</p>
       <p><strong>Jours sans dépense.</strong> Quand vous touchez «&nbsp;Rien dépensé&nbsp;», nous gardons la date de ce jour et le moment où vous l'avez confirmé. Cela sert seulement à votre semaine et à votre série.</p>
       <p><strong>Ce que l'application garde pour vous.</strong> Vos réglages (Coach, notifications), les conseils reçus, la répartition de votre argent à la fin d'un mois quand vous la confirmez, et le nombre d'analyses et de questions utilisées dans le mois.</p>
@@ -78,10 +78,10 @@
       </ul>
 
       <h3>Conversations avec le Coach</h3>
-      <p>Nous gardons le texte de vos questions et des réponses du Coach, pour que vous retrouviez votre conversation. Il est stocké chez Supabase, au Canada (région de Montréal), tant que votre compte est actif.</p>
+      <p>Nous gardons le texte de vos questions et des réponses du Coach. À partir de la version 1.7.3, nous gardons aussi les cartes qu'il vous montre et ce que vous notez avec leurs boutons (par exemple le magasin, le montant et la date), pour que vous retrouviez votre conversation, que rien ne soit noté deux fois et que vous puissiez annuler. Tout est stocké chez Supabase, au Canada (région de Montréal), tant que votre compte est actif.</p>
       <ul>
         <li><strong>Les images que vous joignez.</strong> Une image jointe à une question est envoyée à Anthropic, aux États-Unis, avec cette question seulement, pour que le Coach puisse y répondre. Economia ne la garde pas&nbsp;: seul le texte de l'échange est conservé. Évitez d'y laisser des renseignements dont le Coach n'a pas besoin, comme un numéro de compte.</li>
-        <li><strong>Vous pouvez tout effacer</strong> à tout moment&nbsp;: Coach IA&nbsp;&gt; Paramètres&nbsp;&gt; «&nbsp;Effacer la conversation&nbsp;». Elle est aussi effacée avec votre compte.</li>
+        <li><strong>Vous pouvez tout effacer</strong> à tout moment&nbsp;: Coach IA&nbsp;&gt; Paramètres&nbsp;&gt; «&nbsp;Effacer la conversation&nbsp;». Elle est aussi effacée avec votre compte. Les dépenses, les objectifs et les budgets que vous avez notés restent dans l'application.</li>
       </ul>
 
       <h3>Étiquette «&nbsp;Pour mes impôts&nbsp;»</h3>
@@ -159,7 +159,8 @@
         <li>les photos de reçus lues par le Scanner, y compris celles ajoutées depuis «&nbsp;Ajouter une dépense&nbsp;»&nbsp;;</li>
         <li>en mode Produit du scanner (versions de l'application avant la 1.7.0), le nom du produit et le nom du magasin, en texte seulement&nbsp;: aucune photo du produit, et pas le prix payé&nbsp;;</li>
         <li>vos questions au Coach, vos derniers échanges avec lui, les images que vous y joignez et vos réglages du Coach (ton, longueur des réponses, sujets choisis)&nbsp;;</li>
-        <li>vos données de budget, pour le Coach et les conseils&nbsp;: revenu, objectif d'épargne, transactions du mois et transactions récentes (magasin, produit, montant, catégorie, date), dépenses fixes, projets d'épargne, budgets par catégorie, argent reçu (avec votre note et le nom de l'objectif ou de la dette où vous l'avez mis), estimation du début de mois et sa date, et titres de vos derniers conseils&nbsp;;</li>
+        <li>à partir de la version 1.7.3, pour le Coach&nbsp;: les cartes de vos derniers échanges, si vous les avez confirmées ou annulées, et le total de vos dépenses des deux mois précédents, par catégorie&nbsp;;</li>
+        <li>vos données de budget, pour le Coach et les conseils&nbsp;: revenu, objectif d'épargne, transactions du mois et transactions récentes (magasin, produit, montant, catégorie, date), dépenses fixes, projets d'épargne, argent mis de côté ce mois-ci (à partir de la version 1.7.3), budgets par catégorie, argent reçu (avec votre note et le nom de l'objectif ou de la dette où vous l'avez mis), estimation du début de mois et sa date, et titres de vos derniers conseils&nbsp;;</li>
         <li>versions de l'application avant la 1.7.0 seulement&nbsp;: si vous êtes Premium et avez indiqué votre région, les 3&nbsp;caractères de la région et les offres publiques des circulaires de votre zone.</li>
       </ul>
       <p><strong>Ce qui n'est pas envoyé à Anthropic&nbsp;:</strong> votre prénom, votre adresse courriel, l'identifiant de votre compte, le solde et le taux de vos dettes, votre série et vos jours «&nbsp;Rien dépensé&nbsp;». Une photo, une note ou une question que vous écrivez peut toutefois en contenir.</p>
